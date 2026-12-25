@@ -8,7 +8,7 @@
   "server": {
     "ip": "MCPSMPS.aternos.me:12236",
     "port": 12236,
-    "version": "1.21.1"
+    "version": "1.26.3"
   },
   "position": {
     "enabled": true,
